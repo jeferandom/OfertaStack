@@ -1,0 +1,10 @@
+{
+  "jobSources": {
+    "computrabajo": {
+      "baseUrl": "https://co.computrabajo.com/trabajo-de-javascript-en-antioquia"
+    },
+    "elempleo": {
+      "baseUrl": "https://www.elempleo.com/co/ofertas-empleo/"
+    }
+  }
+}
